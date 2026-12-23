@@ -1,0 +1,53 @@
+{{- /* Projetos do portfólio: páginas de content/projects com o bloco "portfolio" no front matter.
+     portfolio.ordem define a posição; portfolio.periodo é o texto de data do card; portfolio.destaque = true usa o card grande.
+     Capa do card grande: capa.webp/png/jpg (foto ou render) ou capa.svg (diagrama) na pasta do projeto. */ -}}
+{{ $projetos := sort (where (where site.RegularPages "Section" "projects") "Params.portfolio" "!=" nil) "Params.portfolio.ordem" }}
+{{ with $projetos }}
+<section class="pf" id="pf" data-view="cards" aria-labelledby="pf-projetos">
+  <div class="pf__bar">
+    <h2 id="pf-projetos">{{ i18n "pf_projects" }}</h2>
+    <div class="pf__view" id="pf-view" role="group" aria-label="{{ i18n "pf_view" }}" hidden>
+      <button type="button" data-set="cards" aria-pressed="true">{{ i18n "pf_cards" }}</button>
+      <button type="button" data-set="lista" aria-pressed="false">{{ i18n "pf_list" }}</button>
+    </div>
+  </div>
+  <ol class="pf__items">
+    {{ range . }}
+    {{ $pf := .Params.portfolio }}
+    <li class="pcard panel{{ if $pf.destaque }} pcard--big{{ end }}">
+      {{ if $pf.destaque }}
+      {{ $svg := .Resources.GetMatch "capa.svg" }}{{ $foto := .Resources.GetMatch "capa.{webp,png,jpg}" }}
+      <div class="pcard__cover{{ if $foto }} pcard__cover--foto{{ else if not $svg }} pcard__cover--vazia{{ end }}"{{ if or $foto (not $svg) }} aria-hidden="true"{{ end }}>{{ with $foto }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ else }}{{ with $svg }}{{ .Content | safeHTML }}{{ end }}{{ end }}</div>
+      {{ end }}
+      <div class="pcard__body">
+        <p class="pcard__when">{{ $pf.periodo }}</p>
+        <h3 class="pcard__title"><a href="{{ .RelPermalink }}" data-goatcounter-click="portfolio/{{ path.Base .File.Dir }}">{{ .Title | markdownify }}</a>{{ if .Draft }} <span class="pcard__draft">{{ i18n "draft_title" }}</span>{{ end }}</h3>
+        <div class="pcard__text">
+          {{ with .Description }}<p>{{ . }}</p>{{ end }}
+          {{ with $pf.serve }}<p class="pcard__for"><strong>{{ i18n "pf_for" }}</strong> {{ . }}</p>{{ end }}
+        </div>
+      </div>
+      {{ with $pf.stack }}<ul class="tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+    </li>
+    {{ end }}
+  </ol>
+</section>
+<script>
+(function () {
+  var pf = document.getElementById("pf"), bar = document.getElementById("pf-view");
+  var botoes = bar.querySelectorAll("button");
+  function usar(v) {
+    pf.dataset.view = v;
+    botoes.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.set === v)); });
+  }
+  bar.hidden = false;
+  try { if (localStorage.getItem("pf-view") === "lista") usar("lista"); } catch (e) {}
+  botoes.forEach(function (b) {
+    b.addEventListener("click", function () {
+      usar(b.dataset.set);
+      try { localStorage.setItem("pf-view", b.dataset.set); } catch (e) {}
+    });
+  });
+})();
+</script>
+{{ end }}

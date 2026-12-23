@@ -131,3 +131,14 @@ other = "Enter your email so I can reply."
 
 [form_mailto]
 other = "Open in my email"
+
+[pf_projects]
+other = "Projects"
+[pf_view]
+other = "How to view the projects"
+[pf_cards]
+other = "Cards"
+[pf_list]
+other = "List"
+[pf_for]
+other = "Good for:"

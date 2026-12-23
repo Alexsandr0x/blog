@@ -1,6 +1,8 @@
 {{ define "main" }}
 <article class="read" style="max-width:none">
   <header class="read__head" style="max-width:var(--measure)">
+    {{ $quando := "" }}{{ if not .Date.IsZero }}{{ $quando = .Date.Format "2006-01-02" }}{{ end }}{{ with .Params.portfolio }}{{ with .periodo }}{{ $quando = . }}{{ end }}{{ end }}
+    {{ with $quando }}<p class="pcard__when">{{ . }}</p>{{ end }}
     <h1 class="glitch" data-text="{{ .Title | plainify }}">{{ .Title | markdownify }}</h1>
     {{ with .Description }}<p style="margin:1rem 0 0;color:var(--muted)">{{ . }}</p>{{ end }}
   </header>
@@ -12,6 +14,8 @@
     </div>
   </section>
   {{ end }}
+  {{ with .Resources.GetMatch "capa.{webp,png,jpg}" }}<div class="pf-diagram pcard__cover--foto"><img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Params.portfolio.capa_alt }}"></div>{{ else }}{{ with .Resources.GetMatch "capa.svg" }}<div class="pf-diagram" tabindex="0">{{ .Content | safeHTML }}</div>{{ end }}{{ end }}
+  {{ with .Params.portfolio }}{{ with .stack }}<ul class="tags pf-stack" aria-label="{{ i18n "cv_skills" }}">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}{{ end }}
   <div class="prose">{{ .Content }}</div>
   <footer class="read__foot"><a class="back" href="{{ (site.GetPage "projects").RelPermalink }}">{{ i18n "back" }}</a></footer>
 </article>
