@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $about := eq .File.Dir "about/" }}
-<article class="read{{ if $about }} read--about{{ end }}">
+<article class="read{{ if $about }} read--about{{ end }}{{ if .Params.largo }} read--wide{{ end }}">
   <header class="read__head">
     <h1 class="glitch" data-text="{{ .Title | plainify }}">{{ .Title | markdownify }}</h1>
     {{ with .Description }}<p class="lead" style="margin:1rem 0 0;color:var(--muted)">{{ . }}</p>{{ end }}

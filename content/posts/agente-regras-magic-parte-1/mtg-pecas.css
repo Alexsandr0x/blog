@@ -1,0 +1,12 @@
+/* Cores do tema do blog (static/css/site.css). O site só tem modo escuro. */
+.mtg-peca{--cds-text-primary:var(--text);--cds-text-secondary:var(--muted);--cds-chart-axis:var(--line);--cds-chart-muted:color-mix(in srgb,var(--muted) 55%,var(--bg));--cds-chart-reference:var(--muted);--cds-chart-reference-tint:var(--fill);--cds-surface-1:var(--bg-deep);--cds-chart-categorical-1:var(--accent);--cds-chart-status-critical:var(--red);--cds-chart-status-good:var(--cyan);margin:1.5rem 0;color:var(--cds-text-primary)}
+.mtg-peca>div{overflow-x:auto}
+.mtg-peca svg{display:block;width:100%;min-width:600px;height:auto;font-family:inherit}
+.mtg-peca button{font-family:inherit}
+.mtg-peca figcaption{margin-top:.5rem;font-size:1rem;color:var(--cds-text-secondary)}
+/* cantos retos, como no resto do site */
+.mtg-peca [style*="border-radius"]{border-radius:0!important}
+.mtg-peca rect{rx:0;ry:0}
+/* nomes das paradas do pipeline: só quando há largura para os sete */
+.mtg-caminho-rotulo{display:none}
+@media (min-width:44rem){.mtg-caminho-rotulo{display:block}}

@@ -1,0 +1,7 @@
+{{- $nome := .Get "nome" -}}
+{{- if not (.Page.Store.Get "mtg-pecas") -}}
+{{- .Page.Store.Set "mtg-pecas" true -}}
+{{- with .Page.Resources.Get "mtg-pecas.css" }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end -}}
+{{- with .Page.Resources.Get "mtg-pecas.js" }}<script defer src="{{ .RelPermalink }}"></script>{{ end -}}
+{{- end -}}
+<figure class="mtg-peca"><div data-mtg-peca="{{ $nome }}">{{ .Get "alt" }}</div>{{ with .Get "legenda" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
