@@ -1,48 +1,67 @@
 ---
 name: alexsandro.dev
-description: Painéis âmbar e ciano sobre preto azulado, texto claro e didático.
+description: Interface do Cyberpunk 2077 em laranja e ciano sobre azul quase preto, com texto claro e didático.
 colors:
-  base: "#0a0f12"
-  surface: "#121a1f"
-  surface-deep: "#0d1519"
-  line: "#26343c"
-  text: "#ece6d8"
-  muted: "#8a979c"
-  amber: "#ffb000"
-  amber-ink: "#1a1000"
-  cyan: "#46d9e8"
-  alert-red: "#ff5a4d"
+  base: "#0e0e17"
+  base-deep: "#08080e"
+  surface: "#17141a"
+  text: "#ebe7e0"
+  muted: "#a69b90"
+  orange: "#fb932e"
+  orange-ink: "#160c02"
+  cyan: "#5ef6ff"
+  cyan-ink: "#04181b"
+  alert-red: "#f75049"
+  gold: "#f0b537"
 typography:
   display:
-    fontFamily: "Shippori Mincho, Iowan Old Style, Georgia, serif"
+    fontFamily: "Rajdhani, Chakra Petch, system-ui, sans-serif"
     fontSize: "6rem"
-    fontWeight: 800
-    lineHeight: 0.95
-    letterSpacing: "-0.03em"
+    fontWeight: 700
+    lineHeight: 0.86
+    letterSpacing: "0.01em"
   headline:
-    fontFamily: "Chakra Petch, Rajdhani, system-ui, sans-serif"
+    fontFamily: "Rajdhani, Chakra Petch, system-ui, sans-serif"
     fontSize: "1.75rem"
     fontWeight: 700
+    lineHeight: 1.15
+    letterSpacing: "0.02em"
+  title:
+    fontFamily: "Rajdhani, Chakra Petch, system-ui, sans-serif"
+    fontSize: "1.375rem"
+    fontWeight: 600
     lineHeight: 1.2
     letterSpacing: "0em"
-  title:
-    fontFamily: "Chakra Petch, Rajdhani, system-ui, sans-serif"
-    fontSize: "1.3125rem"
-    fontWeight: 700
-    lineHeight: 1.3
-    letterSpacing: "0em"
   body:
-    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
-    fontSize: "1.0625rem"
-    fontWeight: 400
-    lineHeight: 1.7
+    fontFamily: "Rajdhani, Chakra Petch, system-ui, sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 500
+    lineHeight: 1.55
+    letterSpacing: "0em"
+  ui:
+    fontFamily: "Rajdhani, Chakra Petch, system-ui, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 500
+    lineHeight: 1.5
     letterSpacing: "0em"
   label:
-    fontFamily: "Chakra Petch, Rajdhani, system-ui, sans-serif"
-    fontSize: "0.8125rem"
+    fontFamily: "Rajdhani, Chakra Petch, system-ui, sans-serif"
+    fontSize: "0.9375rem"
     fontWeight: 700
+    lineHeight: 1.2
+    letterSpacing: "0.12em"
+  brand:
+    fontFamily: "Orbitron, Rajdhani, system-ui, sans-serif"
+    fontSize: "0.9375rem"
+    fontWeight: 600
     lineHeight: 1
-    letterSpacing: "0.14em"
+    letterSpacing: "0.1em"
+  code:
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: "0em"
 rounded:
   none: "0px"
   chamfer: "14px"
@@ -54,138 +73,174 @@ spacing:
   xl: "3rem"
 components:
   button-primary:
-    backgroundColor: "{colors.amber}"
-    textColor: "{colors.amber-ink}"
+    backgroundColor: "{colors.orange}"
+    textColor: "{colors.orange-ink}"
     typography: "{typography.label}"
     rounded: "{rounded.none}"
-    padding: "0.7rem 1.25rem"
+    padding: "0.55rem 1.5rem 0.5rem 1.25rem"
+    height: "2.75rem"
+  button-primary-hover:
+    backgroundColor: "{colors.cyan}"
+    textColor: "{colors.cyan-ink}"
   button-ghost:
     backgroundColor: "transparent"
-    textColor: "{colors.amber}"
+    textColor: "{colors.orange}"
     typography: "{typography.label}"
     rounded: "{rounded.none}"
-    padding: "0.7rem 1.25rem"
+    padding: "0.55rem 1.5rem 0.5rem 1.25rem"
   panel:
-    backgroundColor: "{colors.surface}"
+    backgroundColor: "transparent"
     textColor: "{colors.text}"
     rounded: "{rounded.chamfer}"
-    padding: "1.25rem 1.375rem"
+    padding: "1.25rem 1.375rem 1.375rem"
   tag:
     backgroundColor: "transparent"
     textColor: "{colors.cyan}"
     typography: "{typography.label}"
     rounded: "{rounded.none}"
-    padding: "0.05rem 0.55rem"
+    padding: "0.12rem 0.55rem 0.06rem"
 ---
 
 # Design System: alexsandro.dev
 
 ## Referências visuais
 
-Os seis painéis do moodboard, a direção aprovada e o diagrama C4 redesenhado estão catalogados em [docs/design-assets.md](docs/design-assets.md), com cópias públicas no Cloud Storage.
+O visual segue o estudo "Cyberpunk 2077 — User Interface (Part 2)", de Vladimír Vilimovský (Behance 133185623). Notas do estudo, capturas de todas as páginas e uma cópia do CSS ficam no Cloud Storage; o índice está em [docs/design-assets.md](docs/design-assets.md). Os moodboards listados lá são do visual anterior ("terminal de garagem"), substituído em 2026-12-29.
 
 ## Overview
 
-**Direção visual: painel técnico feito à mão**
+**Direção visual: tela cheia do jogo**
 
-Uma máquina técnica e tensa por fora, didática e acolhedora por dentro. O site se comporta como um painel de controle feito à mão por alguém que quer ensinar: preto azulado, âmbar de fósforo como voz dominante, ciano como apoio, linhas finas de 1px e painéis de canto cortado sobre uma grade de caracteres. O visual vem de terminais de máquinas de ficção científica (NERV, HUD de Cyberpunk 2077) e de monitores ASCII, mas o texto continua simples.
+O site imita as telas cheias do Cyberpunk 2077. A home é o Hub Menu, as listas são o Journal e a página de leitura é um verbete do Codex. O que o jogo faz em vermelho, o site faz em laranja. O texto continua simples: a estética não vale como desculpa para texto obscuro.
 
-A densidade é média: vitrines (home, portfólio, projetos) carregam o efeito; páginas de leitura (posts, palestras, HEA) são calmas, com fundo liso, coluna de 70 caracteres e contraste alto. O mundo é só escuro, pensado para uma tela à noite.
+O mundo é só escuro, pensado para uma tela à noite. A densidade é média e a mesma em todas as páginas; leitura e vitrine usam os mesmos blocos.
 
 **Key Characteristics:**
-- Preto azulado nunca puro; um acento dominante e um de apoio.
-- Três vozes tipográficas com função fixa.
-- Três molduras: borda simples, canto cortado (diagonal de 1px desenhada), linha dupla (reservada).
-- Efeitos (pontos, scanlines, glitch curto) só nas vitrines, em CSS, e param com `prefers-reduced-motion`.
+- Azul quase preto com um clarão laranja que desce do topo e uma malha fina de pontos.
+- Uma fonte para tudo que se lê; caixa alta em estrutura, caixa normal em conteúdo.
+- Células translúcidas com canto inferior direito chanfrado e, nas listas, aba sólida à esquerda.
+- Em foco, a ação vira bloco ciano com texto escuro.
 
 ## Colors
 
-Paleta de fósforo: um preto frio, um quente de texto, um amarelo-âmbar e um ciano.
+Paleta tirada do estudo: o azul mais escuro, o ciano e o vermelho da paleta principal do jogo, e o laranja da secundária.
 
 ### Primary
-- **Âmbar de Fósforo** (#ffb000): links, títulos de seção (h2), botão principal, item de menu ativo, marcador de lista. Contraste 10,5:1 sobre a base.
+- **Laranja** (#fb932e): títulos de seção (h2), abas das células, botão principal, links, marcador de lista. Contraste 8,5:1 sobre a base.
 
 ### Secondary
-- **Ciano de Apoio** (#46d9e8): prompt do terminal, tags, anel de foco de teclado, hover de link. Contraste 11,3:1.
+- **Ciano** (#5ef6ff): datas, tags, foco de teclado, hover, aba ativa do menu, seleção de texto. Contraste 15:1.
 
 ### Tertiary
-- **Vermelho de Alerta** (#ff5a4d): só estado (aviso de rascunho, erro). Contraste 6,3:1.
+- **Vermelho de Alerta** (#f75049): só erro e rascunho.
+- **Ouro** (#f0b537): só números no realce de código.
 
 ### Neutral
-- **Preto de Tela** (#0a0f12): fundo de toda página.
-- **Superfície de Painel** (#121a1f): painéis e linha de lista em hover.
-- **Vidro Fundo** (#0d1519): blocos de código e monitor CRT.
-- **Linha de Grade** (#26343c): bordas e divisórias de 1px.
-- **Branco Quente** (#ece6d8): texto corrido (15,5:1).
-- **Cinza de Metadado** (#8a979c): datas e legendas (6,4:1).
+- **Base** (#0e0e17): fundo de toda página.
+- **Base Funda** (#08080e): blocos de código, campos de formulário, capas.
+- **Superfície** (#17141a): preenchimento opaco de nós de diagrama.
+- **Texto** (#ebe7e0): texto corrido (15:1).
+- **Metadado** (#a69b90): descrições e rótulos secundários, cinza puxado para o laranja (6,9:1).
+- **Tinta sobre Laranja** (#160c02) e **Tinta sobre Ciano** (#04181b): texto sobre os dois acentos.
+
+### Translúcidos
+Derivados do laranja e do ciano, definidos em `:root`:
+- `--fill` laranja a 7% (célula em repouso), `--fill-2` a 15% (hover e faixa de título).
+- `--line` laranja a 30% (borda de 1px), `--line-soft` a 15% (divisória interna).
+- `--cyan-line` ciano a 35% (borda de tag e de código inline).
+- No fundo: clarão a 16% e pontos a 10%.
 
 ### Named Rules
-**The Two Signals Rule.** Âmbar guia, ciano liga, vermelho avisa. Nenhuma outra cor de acento entra: verde, roxo e magenta estão fora.
+**The Three Signals Rule.** Laranja guia, ciano seleciona, vermelho avisa. Verde, roxo e magenta estão fora.
 
-**The Alert Is State Rule.** O vermelho nunca decora; só sinaliza estado.
+**The Opacity Is State Rule.** Estado se mostra por opacidade da mesma cor (7% em repouso, 15% em hover), nunca por cor nova.
+
+**The Cyan Block Rule.** Botão, alternador e célula do Hub em hover ou foco ganham fundo ciano cheio com texto escuro. É a opção selecionada dos diálogos do jogo. Não substituir por brilho ou sombra.
 
 ## Typography
 
-**Display Font:** Shippori Mincho 800 (com Iowan Old Style, Georgia)
-**Body Font:** JetBrains Mono (com ui-monospace, Menlo)
-**Label Font:** Chakra Petch (com Rajdhani, system-ui)
+**Texto e interface:** Rajdhani 500, 600 e 700
+**Marca:** Orbitron 600
+**Código:** JetBrains Mono
 
-**Character:** Uma serifa pesada de título contra monoespaçada de texto e etiquetas angulares: livro técnico, terminal e painel de controle na mesma página. Fontes hospedadas no próprio site (subconjunto latino, OFL).
+**Character:** Rajdhani é a fonte principal do jogo: estreita, técnica e legível. Orbitron, a complementar do jogo, aparece só na marca do cabeçalho. Fontes hospedadas no próprio site (subconjunto latino, OFL).
 
 ### Hierarchy
-- **Display** (800, clamp até 6rem, 0.95): nome do site no hero; h1 de página em escala menor (2,25 a 3,5rem).
-- **Headline** (Chakra 700, 1.75rem, 1.2): h2 de leitura, em âmbar.
-- **Title** (Chakra 700, 1.3125rem, 1.3): h3, títulos de linha de lista.
-- **Body** (400, 1.0625rem, 1.7): texto corrido, coluna de 70ch.
-- **Label** (Chakra 700, 0.8125rem, 0.14em, caixa alta): títulos de painel, menu, botões, metadados.
+- **Display** (700, clamp(3.25rem, 10vw, 6rem), 0.86, caixa alta): nome na home. O h1 de página usa clamp(2.25rem, 5.5vw, 3.5rem) com linha 1.
+- **Headline** (700, 1.75rem, 1.15, caixa alta): h2 de leitura, em laranja.
+- **Title** (600, 1.375rem, 1.2): título de item de lista; 1.1875rem na célula compacta. O h3 usa 1.4375rem em 700.
+- **Body** (500, 1.25rem, 1.55): texto corrido, coluna de 68ch.
+- **UI** (500, 1.125rem, 1.5): texto de interface e descrições.
+- **Label** (700, 0.9375rem a 1rem, 0.09 a 0.12em, caixa alta): menu, botões, títulos de painel. Tags e datas pequenas descem a 0.8125rem.
+- **Code** (400, 0.875rem, 1.6): blocos de código.
 
 ### Named Rules
-**The Three Voices Rule.** Mincho só em nome e títulos de página; Chakra Petch só em estrutura (menu, rótulos, h2/h3); mono em tudo que se lê.
+**The One Voice Rule.** Rajdhani em tudo que se lê. Orbitron só na marca. Mono só em código, nunca como enfeite técnico.
 
-**The No Kicker Rule.** Nenhum rótulo pequeno acima de um título e nenhuma numeração decorativa: o título carrega o próprio peso.
+**The Case Rule.** Caixa alta em estrutura (h1, h2, menu, rótulos, botões, tags). Título de item de lista e texto corrido ficam em caixa normal.
+
+**The Small X-Height Rule.** Rajdhani é baixa: texto corrido em 1.25rem e nada abaixo de 0.8125rem.
+
+**The No Kicker Rule.** Nenhum rótulo pequeno acima de um título e nenhuma numeração decorativa.
 
 ## Layout
 
-Página de 76rem com gutter fluido (1 a 2,5rem). Vitrine em três zonas (perfil e atalhos, destaque, novidades) com `minmax(0, 15rem) 1fr minmax(0, 17rem)`; abaixo de 68rem vira duas colunas e abaixo de 52rem uma coluna, com o hero primeiro. Leitura em coluna única de 70ch. Listas em linhas com data de 7,5rem à esquerda. Ritmo de espaçamento em rem: mais espaço acima de um título (2,5 a 2,75rem) que abaixo (0,6 a 0,75rem).
+Página de 76rem com margem fluida (1 a 2,5rem). A home usa grade de 12 colunas: nome e ações em 7, palestras recentes em 5, a fileira do Hub na largura toda e, abaixo, posts, HEA e lateral em 5, 4 e 3. Sem posts publicados, a coluna some e HEA e lateral ficam em 8 e 4. Leitura em coluna única de 68ch. Listas em células empilhadas com 0,5rem de vão, data à direita.
+
+Quebras: 72rem (o menu desce para uma segunda linha), 68rem (home em duas colunas, Hub em três células por linha), 52rem (uma coluna, Hub em duas, data acima do título).
 
 ## Elevation & Depth
 
-Plano por tonalidade: sem sombras. Profundidade vem de camadas de superfície (base, painel, vidro fundo) e de linhas de 1px. O único brilho é o de fósforo em texto de destaque (`text-shadow` com deslocamento e desfoque) e no hero.
+Sem sombras. A profundidade vem de camadas translúcidas sobre o fundo e de linhas de 1px. Não há brilho de texto nem halo.
 
 ## Shapes
 
-Ângulos retos, sem arredondamento. A assinatura é o **canto cortado**: um chanfro de 14px no canto superior direito (`clip-path`), com a diagonal desenhada à parte em 1px para não perder a borda. Botões e tags são retangulares. O hero usa um painel de pontos (grade de 12px) com máscara que corre devagar.
+Ângulos retos, sem arredondamento. A assinatura é o **canto inferior direito chanfrado**: 14px no painel, 12px na célula, 10px no botão, 9px na célula compacta, 22px na foto. Onde há borda, a diagonal é desenhada à parte em 1px, porque o `clip-path` corta a borda.
+
+A célula de lista tem três partes, como no jogo: aba sólida de 6px, vão de 4px e célula. A aba é um `::before` e a célula um `::after`; não é `border-left`.
 
 ## Components
 
+### Barra superior
+Marca à esquerda em Orbitron, abas no centro, idioma à direita em caixinhas com borda. A aba ativa (`aria-current="page"`) fica em texto claro com sublinhado ciano de 2px que cresce da esquerda.
+
 ### Buttons
-- **Shape:** retângulo, sem raio (0px).
-- **Primary:** fundo âmbar (#ffb000), texto #1a1000, Chakra Petch 700 em caixa alta com 0.12em; padding 0.7rem 1.25rem.
-- **Hover / Focus:** fundo vira branco quente; foco com anel ciano de 2px com offset de 3px.
-- **Ghost:** borda de 1px âmbar, texto âmbar, hover com 12% de âmbar.
+- **Primary:** fundo laranja, texto #160c02, label em caixa alta, canto chanfrado de 10px, altura mínima de 2.75rem.
+- **Ghost:** célula translúcida (`--fill-2`) com borda interna de 1px e texto laranja.
+- **Hover / Focus:** os dois viram bloco ciano com texto #04181b. Pressionado: branco.
 
 ### Panel
-Superfície #121a1f, borda de 1px (#26343c), canto cortado de 14px. Título em label âmbar. Variante quente: borda âmbar.
+Preenchimento `--fill`, borda de 1px `--line`, chanfro de 14px com diagonal desenhada. O título é uma faixa colada no topo, em `--fill-2`, com label laranja. Variante `--hot`: borda laranja cheia.
+
+### Célula de lista
+Aba laranja a 45% que vai a 100% em hover; célula de `--fill` a `--fill-2`. Título em 600, descrição em metadado, data em ciano à direita.
+
+### Célula do Hub
+Mesma anatomia, com ícone ciano de traço único (1.5, caixa de 24, pontas quadradas), nome em caixa alta e contagem de itens. Em hover ou foco a célula inteira vira bloco ciano.
 
 ### Tag
-Retângulo com borda de 1px, texto ciano, label de 0.75rem.
+Borda ciano a 35%, texto ciano em caixa alta. Com link, o hover preenche de ciano. Variante laranja para Slides e Gravação.
 
-### Navigation
-Menu em label caixa alta; item ativo em âmbar com sublinhado de 2px; seletor pt/en à direita. Em telas estreitas quebra em linhas.
+### Leitura
+Cabeçalho com h1, data e tags, e linha embaixo. Citação é uma célula translúcida com borda, sem barra lateral. Código inline em caixa funda com borda ciano.
 
-### Monitor CRT (assinatura)
-Bloco "ls palestras/" sobre #070b0d com texto real em âmbar com brilho suave, scanlines finas, vinheta e uma faixa luminosa que sobe devagar. O texto continua selecionável; os efeitos somem com `prefers-reduced-motion`.
+### Formulário
+Campos em base funda com borda laranja a 30%; foco troca para ciano. Erro pinta a borda de vermelho e mostra a mensagem abaixo do campo.
+
+## Motion
+
+Um glitch de 0,6 s no h1 ao carregar (ciano e vermelho deslocados) e transições de 0,2 s nas células, com `cubic-bezier(0.16, 1, 0.3, 1)`. O sublinhado do menu leva 0,3 s. Tudo desliga com `prefers-reduced-motion`.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** manter leitura sem efeito: fundo liso, 70ch, contraste mínimo de 4,5:1.
-- **Do** usar âmbar para guiar e ciano para ligar; vermelho só para estado.
-- **Do** desenhar o canto cortado com a diagonal de 1px, não só com `clip-path`.
+- **Do** usar as variáveis de `:root`; cor nova fora da paleta precisa de motivo.
+- **Do** desenhar a diagonal de 1px em todo chanfro com borda.
+- **Do** manter 4,5:1 de contraste mínimo em texto sobre #0e0e17.
 - **Do** respeitar `prefers-reduced-motion` em todo efeito.
 
 ### Don't:
-- **Don't** usar kanji, listras de perigo, papel amassado ou outro ornamento do Evangelion.
-- **Don't** usar verde, roxo, magenta ou neon com vidro líquido.
-- **Don't** exigir clique para mostrar conteúdo, nem WebGL, bibliotecas externas ou voz sintetizada.
-- **Don't** empilhar mais de três tipos de moldura numa página.
+- **Don't** trazer de volta monitor CRT, scanlines, prompt de terminal, cursor piscando, HUD animado ou serifa.
+- **Don't** usar kanji, listras de perigo, verde, roxo, magenta ou neon com vidro.
+- **Don't** usar `border-left` colorido no lugar da aba, nem sombra ou brilho no lugar do bloco ciano.
+- **Don't** exigir clique para mostrar conteúdo, nem WebGL ou bibliotecas externas.
