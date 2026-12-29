@@ -169,7 +169,7 @@ Derivados do laranja e do ciano, definidos em `:root`:
 - **Display** (700, clamp(3.25rem, 10vw, 6rem), 0.86, caixa alta): nome na home. O h1 de página usa clamp(2.25rem, 5.5vw, 3.5rem) com linha 1.
 - **Headline** (700, 1.75rem, 1.15, caixa alta): h2 de leitura, em laranja.
 - **Title** (600, 1.375rem, 1.2): título de item de lista; 1.1875rem na célula compacta. O h3 usa 1.4375rem em 700.
-- **Body** (500, 1.25rem, 1.55): texto corrido, coluna de 68ch.
+- **Body** (500, 1.25rem, 1.55): texto corrido, coluna de 56rem.
 - **UI** (500, 1.125rem, 1.5): texto de interface e descrições.
 - **Label** (700, 0.9375rem a 1rem, 0.09 a 0.12em, caixa alta): menu, botões, títulos de painel. Tags e datas pequenas descem a 0.8125rem.
 - **Code** (400, 0.875rem, 1.6): blocos de código.

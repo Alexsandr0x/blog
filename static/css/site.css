@@ -42,12 +42,15 @@
 
   --page: 76rem;
   --gutter: clamp(1rem, 4vw, 2.5rem);
-  --measure: 68ch;
+  --measure: 56rem;
   --cut: 14px;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+/* monitor grande: o site inteiro cresce junto, porque as medidas são em rem */
+@media (min-width: 120rem) { html { font-size: 112.5%; } }
+@media (min-width: 160rem) { html { font-size: 125%; } }
 html { -webkit-text-size-adjust: 100%; scrollbar-color: rgb(251 147 46 / 0.45) var(--bg-deep); scrollbar-width: thin; scroll-padding-top: 1rem; }
 body {
   margin: 0;
@@ -203,9 +206,6 @@ a:hover { color: var(--cyan); text-decoration-color: currentColor; }
 
 /* ---------- leitura: verbete do Codex ---------- */
 .read { max-width: var(--measure); }
-/* leitura larga: opção por página (largo: true no front matter), para posts com gráficos e capturas de tela */
-.read--wide { max-width: 56rem; }
-.read--wide .prose > * { max-width: none; }
 .read__head { margin-bottom: clamp(1.5rem, 4vw, 2.5rem); padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
 .prose { font-size: 1.25rem; line-height: 1.55; }
 .prose > * { max-width: var(--measure); }

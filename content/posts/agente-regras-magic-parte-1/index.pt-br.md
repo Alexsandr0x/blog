@@ -3,7 +3,6 @@ title: "Um agente que resolve regras de Magic, parte 1"
 translationKey: "agente-regras-magic-parte-1"
 date: 2026-12-29
 draft: false
-largo: true
 ---
 
 ## Você já jogou Magic: The Gathering?
