@@ -28,7 +28,7 @@ Site pessoal multi-uso. Apesar de se chamar "blog", reúne quatro frentes e uma 
 - Camada de deploy automático obrigatória.
 
 ## Brand Commitments
-Restrição visual binding declarada pelo dono: o site deve parecer um terminal de computador em uma realidade cyberpunk (referências: terminais de máquinas de Evangelion e Cyberpunk 2077), com aura retro de monitor ASCII e vibe DIY/hacker. Vale só para o visual; o texto permanece simples.
+Restrição visual binding declarada pelo dono (revista em 2026-12-29): o site deve parecer a interface do jogo Cyberpunk 2077, limpa, tendo como referência o estudo de UI de Vladimír Vilimovský (Behance 133185623). A cor dominante é o laranja, com ciano de apoio. Evangelion e a aura retro de monitor ASCII saíram da referência. Vale só para o visual; o texto permanece simples.
 
 ## Evidence on Hand
 Posts em `content/posts`, talks em `content/lessons` (3 talks), projeto em `content/projects`, HEA em `content/hea`, página Sobre em `content/about`. Não há currículo estruturado no repositório: o conteúdo do "quase currículo" precisa vir de Alex e não deve ser inventado.

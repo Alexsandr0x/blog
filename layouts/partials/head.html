@@ -1,6 +1,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0a0f12">
+<meta name="theme-color" content="#0e0e17">
 <title>{{ if and .Title (not .IsHome) }}{{ .Title }} &ndash; {{ end }}{{ .Site.Title }}</title>
 {{ $desc := .Params.description | default (i18n "hero_lead") }}
 <meta name="description" content="{{ $desc }}">
@@ -26,8 +26,7 @@
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | absURL }}">
 {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">{{ end }}
 
-<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/ShipporiMincho-800.woff2" | absURL }}" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/JetBrainsMono-400.woff2" | absURL }}" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/ChakraPetch-700.woff2" | absURL }}" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/Rajdhani-500.woff2" | absURL }}" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/Rajdhani-700.woff2" | absURL }}" crossorigin>
 <link rel="stylesheet" href="{{ "css/site.css" | absURL }}">
 {{ with site.Params.goatcounter }}{{ if hugo.IsProduction }}<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{{ end }}{{ end }}

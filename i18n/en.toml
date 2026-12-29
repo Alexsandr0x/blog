@@ -142,3 +142,9 @@ other = "Cards"
 other = "List"
 [pf_for]
 other = "Good for:"
+
+[hub_nav]
+other = "Site sections"
+[entries]
+one = "{{ .Count }} entry"
+other = "{{ .Count }} entries"

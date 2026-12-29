@@ -30,3 +30,15 @@ Os arquivos abaixo guardam as referências usadas para definir a identidade visu
 - Direção aprovada: `DESIGN.md`
 - Regras do produto: `PRODUCT.md`
 - Briefs e avaliações: `.impeccable/`
+
+## Rebrand Cyberpunk 2077 (2026-12-29)
+
+O visual atual segue a interface do jogo Cyberpunk 2077, em laranja. Os painéis do moodboard acima são do visual anterior ("terminal de garagem") e ficam como histórico.
+
+Cada retrato guarda o CSS, os layouts, as fontes, capturas de todas as páginas e as notas da referência. Os arquivos são privados (leitura pelo gcloud logado), ao contrário dos moodboards acima.
+
+| Retrato | Pasta |
+|---|---|
+| 2026-12-29 | `gs://alexsandro-cdn/design/alexsandro.dev/rebrand-cp2077/2026-12-29/` (comece pelo `LEIAME.md`) |
+
+Para guardar ou baixar um retrato, use a skill `blog-cp2077-arquivo`. O sistema visual está na skill `blog-cp2077-sistema` e o fluxo de edição em `blog-cp2077-editar`.
