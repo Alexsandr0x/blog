@@ -86,7 +86,7 @@ A pergunta não menciona marcadores, mas a regra imaginada fala em "loyalty coun
 
 {{< mtg-peca nome="recall" legenda="140 perguntas de desenvolvimento, 23/12/2026" alt="Gráfico: regra certa entre os 5 primeiros resultados. Ponto de partida 25%, tradução 35%, pipeline 46%, embedding maior 54%, reranqueador 61%, HyDE 69%. Meta: 80%." >}}
 
-As três últimas etapas ainda estão no laboratório: eu medi, mas a produção continua rodando um modelo menor, sem elas. Nas 60 perguntas reservadas, o mesmo caminho foi de 18% para 68%.
+Nas 60 perguntas reservadas, o mesmo caminho foi de 18% para 68%.
 
 Também testei ideias que pareciam boas e ficaram de fora porque não deram ganho, como usar o grafo de palavras-chave e acrescentar o contexto da carta na busca.
 
@@ -143,7 +143,7 @@ Uma das que errei foi Blood Moon com Urborg: o agente disse que as Planícies vi
 
 Esse texto nasce incompleto de propósito, porque vai ser um processo de aprendizado contínuo de meses e eu quero mostrar o caminho. Os próximos passos:
 
-- Levar pra produção o que já funcionou no laboratório e subir a citação da regra certa de 56% para 80%.
+- Subir a citação da regra certa de 56% para 80%.
 - Ensinar o agente a montar os cenários de camadas, que hoje ele acerta em 7 de 14.
 - Incluir as regras de torneio.
 - Calibrar o avaliador com julgamento humano.
